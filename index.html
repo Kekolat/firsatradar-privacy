@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FırsatRadar - Gizlilik Politikası / Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #1e293b;
+            background: #f8fafc;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+        .header {
+            background: linear-gradient(135deg, #047853, #0d9488);
+            color: white;
+            padding: 48px 24px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        .header p {
+            opacity: 0.85;
+            font-size: 14px;
+        }
+        .lang-switch {
+            text-align: center;
+            margin: 24px 0;
+        }
+        .lang-switch a {
+            display: inline-block;
+            padding: 8px 20px;
+            margin: 0 6px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            border: 2px solid #059669;
+            color: #059669;
+            transition: all 0.2s;
+        }
+        .lang-switch a.active, .lang-switch a:hover {
+            background: #059669;
+            color: white;
+        }
+        .section {
+            background: white;
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+        .section h2 {
+            font-size: 20px;
+            color: #059669;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #ecfdf5;
+        }
+        .section h3 {
+            font-size: 16px;
+            color: #334155;
+            margin: 16px 0 8px;
+        }
+        .section p, .section li {
+            font-size: 15px;
+            color: #475569;
+            margin-bottom: 10px;
+        }
+        .section ul {
+            padding-left: 24px;
+            margin-bottom: 12px;
+        }
+        .section li {
+            margin-bottom: 6px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 14px;
+        }
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        th {
+            background: #f0fdf4;
+            font-weight: 600;
+            color: #047853;
+        }
+        .highlight {
+            background: #f0fdf4;
+            border-left: 4px solid #059669;
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+        }
+        .footer {
+            text-align: center;
+            padding: 32px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+        .lang-content { display: none; }
+        .lang-content.active { display: block; }
+    </style>
+    <script>
+        function switchLang(lang) {
+            document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.lang-switch a').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.' + lang).forEach(el => el.classList.add('active'));
+            document.querySelector('[data-lang="' + lang + '"]').classList.add('active');
+        }
+    </script>
+</head>
+<body>
+
+<div class="header">
+    <h1>FırsatRadar</h1>
+    <p>Gizlilik Politikası / Privacy Policy</p>
+    <p>Son güncelleme / Last updated: 26 Şubat 2026</p>
+</div>
+
+<div class="container">
+
+<div class="lang-switch">
+    <a href="javascript:switchLang('tr')" data-lang="tr" class="active">🇹🇷 Türkçe</a>
+    <a href="javascript:switchLang('en')" data-lang="en">🇬🇧 English</a>
+</div>
+
+<!-- ==================== TÜRKÇE ==================== -->
+<div class="lang-content tr active">
+
+<div class="section">
+    <h2>1. Genel Bakış</h2>
+    <p>FırsatRadar ("Uygulama", "biz", "bizim"), kullanıcıların yakınlarındaki indirim ve fırsatları keşfetmesini ve topluluğa paylaşmasını sağlayan bir mobil uygulamadır. Bu Gizlilik Politikası, kişisel verilerinizin nasıl toplandığını, kullanıldığını, saklandığını ve korunduğunu açıklar.</p>
+    <div class="highlight">
+        <strong>Özet:</strong> Yalnızca uygulamanın çalışması için gerekli verileri topluyoruz. Verilerinizi üçüncü taraflara satmıyoruz. Verilerinizi istediğiniz zaman silebilirsiniz.
+    </div>
+</div>
+
+<div class="section">
+    <h2>2. Topladığımız Veriler</h2>
+
+    <h3>2.1 Hesap Bilgileri (Google ile Giriş)</h3>
+    <p>Google ile giriş yaptığınızda aşağıdaki bilgileri alırız:</p>
+    <ul>
+        <li>Ad ve soyad</li>
+        <li>E-posta adresi</li>
+        <li>Google profil fotoğrafı URL'si</li>
+        <li>Google hesap kimliği (UID)</li>
+    </ul>
+    <p>Ayrıca uygulama içinde benzersiz bir kullanıcı adı (nickname) seçmeniz istenir.</p>
+
+    <h3>2.2 Konum Verileri</h3>
+    <p>Yakınızıdaki fırsatları gösterebilmek için cihazınızın konum bilgisini kullanırız. Konum verisi yalnızca uygulama kullanımdayken toplanır ve yalnızca şu amaçlarla kullanılır:</p>
+    <ul>
+        <li>Yakınızdaki indirim ve fırsatları haritada göstermek</li>
+        <li>Paylaştığınız fırsata mağaza konumu eklemek</li>
+        <li>Konum bazlı filtreleme yapmak</li>
+    </ul>
+
+    <h3>2.3 Kullanıcı Tarafından Oluşturulan İçerik</h3>
+    <ul>
+        <li>Fırsat fotoğrafları (kamera ile çekilen)</li>
+        <li>Fotoğraf üzerine eklenen çizim ve metin açıklamaları</li>
+        <li>Ürün kategorisi, fiyat aralığı, mağaza bilgisi</li>
+        <li>Oylama (upvote/downvote) verileri</li>
+    </ul>
+
+    <h3>2.4 Cihaz ve Kullanım Verileri</h3>
+    <ul>
+        <li>Cihaz modeli ve işletim sistemi sürümü</li>
+        <li>Uygulama sürümü</li>
+        <li>Uygulama açılma ve kullanım süreleri (anonim istatistikler)</li>
+        <li>Hata raporları (crash logs)</li>
+    </ul>
+
+    <h3>2.5 Abonelik ve Ödeme Bilgileri</h3>
+    <p>Premium abonelik işlemleri tamamen Google Play üzerinden yönetilir. Kredi kartı veya banka bilgileriniz tarafımızca hiçbir şekilde toplanmaz veya saklanmaz. Yalnızca abonelik durumu (aktif/pasif) ve bitiş tarihi bilgisi tutulur.</p>
+
+    <h3>Veri Toplama Özet Tablosu</h3>
+    <table>
+        <tr><th>Veri Türü</th><th>Amaç</th><th>Saklama Süresi</th></tr>
+        <tr><td>Ad, e-posta</td><td>Hesap yönetimi</td><td>Hesap silinene kadar</td></tr>
+        <tr><td>Kullanıcı adı</td><td>Topluluk kimliği</td><td>Hesap silinene kadar</td></tr>
+        <tr><td>Konum</td><td>Yakındaki fırsatlar</td><td>Oturum süresince</td></tr>
+        <tr><td>Fotoğraflar</td><td>Fırsat paylaşımı</td><td>İçerik silinene kadar</td></tr>
+        <tr><td>Cihaz bilgisi</td><td>Hata düzeltme</td><td>90 gün</td></tr>
+        <tr><td>Abonelik durumu</td><td>Premium erişim</td><td>Abonelik süresince</td></tr>
+    </table>
+</div>
+
+<div class="section">
+    <h2>3. Verilerin Kullanım Amaçları</h2>
+    <p>Topladığımız verileri yalnızca şu amaçlarla kullanırız:</p>
+    <ul>
+        <li>Uygulama hizmetlerinin sağlanması ve iyileştirilmesi</li>
+        <li>Kullanıcı hesabının oluşturulması ve yönetimi</li>
+        <li>Konum bazlı fırsat gösterimi</li>
+        <li>Topluluk içerik moderasyonu ve güvenliği</li>
+        <li>Haftalık sıralama ve rozet sistemlerinin işletilmesi</li>
+        <li>Premium abonelik yönetimi</li>
+        <li>Teknik sorunların tespiti ve giderilmesi</li>
+        <li>Yasal yükümlülüklerin yerine getirilmesi</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>4. Veri Paylaşımı ve Üçüncü Taraflar</h2>
+    <p>Kişisel verilerinizi üçüncü taraflara <strong>satmıyoruz</strong>. Verilerinizi yalnızca aşağıdaki hizmet sağlayıcılarla, hizmetin işletilmesi amacıyla paylaşırız:</p>
+    <table>
+        <tr><th>Hizmet Sağlayıcı</th><th>Amaç</th><th>Gizlilik Politikası</th></tr>
+        <tr><td>Google Firebase</td><td>Kimlik doğrulama, veritabanı, dosya depolama, bildirimler</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+        <tr><td>Google Maps Platform</td><td>Harita ve konum hizmetleri</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+        <tr><td>Google Play</td><td>Uygulama dağıtımı ve abonelik ödemeleri</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+    </table>
+    <p>Yasal zorunluluk durumunda (mahkeme kararı, yasal süreç) verileriniz ilgili makamlarla paylaşılabilir.</p>
+</div>
+
+<div class="section">
+    <h2>5. Veri Güvenliği</h2>
+    <p>Verilerinizi korumak için aşağıdaki önlemleri alıyoruz:</p>
+    <ul>
+        <li>Tüm veri aktarımları SSL/TLS şifreleme ile korunur</li>
+        <li>Firebase güvenlik kuralları ile veritabanı erişimi kısıtlanır</li>
+        <li>Kullanıcılar yalnızca kendi verilerine erişebilir</li>
+        <li>Fotoğraflar güvenli Firebase Storage üzerinde saklanır</li>
+        <li>Ödeme bilgileri Google Play altyapısında işlenir, sunucularımızda tutulmaz</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>6. Kullanıcı Hakları</h2>
+    <p>Aşağıdaki haklara sahipsiniz:</p>
+    <ul>
+        <li><strong>Erişim hakkı:</strong> Hangi verilerinizin toplandığını öğrenebilirsiniz</li>
+        <li><strong>Düzeltme hakkı:</strong> Yanlış veya eksik verilerinizi düzelttirebilirsiniz</li>
+        <li><strong>Silme hakkı:</strong> Hesabınızı ve tüm ilişkili verileri silebilirsiniz</li>
+        <li><strong>Taşınabilirlik hakkı:</strong> Verilerinizin bir kopyasını talep edebilirsiniz</li>
+        <li><strong>İtiraz hakkı:</strong> Veri işleme faaliyetlerine itiraz edebilirsiniz</li>
+    </ul>
+    <div class="highlight">
+        <strong>Hesap silme:</strong> Uygulama içinden Profil &gt; Hesabı Sil seçeneğini kullanarak hesabınızı ve tüm verilerinizi kalıcı olarak silebilirsiniz. Alternatif olarak aşağıdaki iletişim bilgilerinden bize ulaşabilirsiniz.
+    </div>
+</div>
+
+<div class="section">
+    <h2>7. Çocukların Gizliliği</h2>
+    <p>FırsatRadar 13 yaşın altındaki çocuklara yönelik değildir. Bilerek 13 yaşın altındaki bireylerden kişisel veri toplamıyoruz. Ebeveyn veya vasisi olduğunuz bir çocuğun uygulamamızı kullandığını fark ederseniz, lütfen bizimle iletişime geçin; ilgili verileri derhal sileriz.</p>
+</div>
+
+<div class="section">
+    <h2>8. Çerezler ve İzleme Teknolojileri</h2>
+    <p>FırsatRadar mobil uygulaması doğrudan çerez (cookie) kullanmaz. Ancak kullandığımız üçüncü taraf hizmetler (Firebase, Google Maps) kendi izleme teknolojilerini kullanabilir. Bu teknolojiler hakkında detaylı bilgi için ilgili hizmet sağlayıcıların gizlilik politikalarını inceleyebilirsiniz.</p>
+</div>
+
+<div class="section">
+    <h2>9. Uygulama İzinleri</h2>
+    <table>
+        <tr><th>İzin</th><th>Neden Gerekli</th></tr>
+        <tr><td>Kamera</td><td>Fırsat fotoğrafı çekmek için</td></tr>
+        <tr><td>Konum (kullanımdayken)</td><td>Yakındaki fırsatları göstermek ve mağaza seçimi için</td></tr>
+        <tr><td>İnternet</td><td>Uygulama hizmetlerine bağlanmak için</td></tr>
+        <tr><td>Depolama</td><td>Fotoğrafları geçici olarak saklamak için</td></tr>
+        <tr><td>Bildirimler</td><td>Yeni fırsat bildirimleri göndermek için</td></tr>
+    </table>
+    <p>Her izin, yalnızca belirtilen amaç için kullanılır. İzinleri cihazınızın ayarlarından istediğiniz zaman geri alabilirsiniz.</p>
+</div>
+
+<div class="section">
+    <h2>10. Politika Değişiklikleri</h2>
+    <p>Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Önemli değişiklikler yapıldığında uygulama içi bildirim ile size haber vereceğiz. Güncellenmiş politika bu sayfada yayınlanacak ve "Son güncelleme" tarihi değiştirilecektir.</p>
+</div>
+
+<div class="section">
+    <h2>11. İletişim</h2>
+    <p>Gizlilik politikamız hakkında sorularınız veya talepleriniz için bize ulaşabilirsiniz:</p>
+    <ul>
+        <li><strong>E-posta:</strong> eefury@gmail.com</li>
+        <li><strong>Konu:</strong> Gizlilik Politikası Talebi</li>
+    </ul>
+    <p>Taleplerinize en geç 30 gün içinde yanıt vereceğiz.</p>
+</div>
+
+<div class="section">
+    <h2>12. Yasal Dayanak</h2>
+    <p>Bu gizlilik politikası, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) ve Google Play Geliştirici Politikaları ile uyumlu olarak hazırlanmıştır.</p>
+</div>
+
+</div>
+<!-- ==================== ENGLISH ==================== -->
+<div class="lang-content en">
+
+<div class="section">
+    <h2>1. Overview</h2>
+    <p>FırsatRadar ("App", "we", "our") is a mobile application that allows users to discover and share deals and discounts near them with the community. This Privacy Policy explains how your personal data is collected, used, stored, and protected.</p>
+    <div class="highlight">
+        <strong>Summary:</strong> We only collect data necessary for the app to function. We do not sell your data to third parties. You can delete your data at any time.
+    </div>
+</div>
+
+<div class="section">
+    <h2>2. Data We Collect</h2>
+
+    <h3>2.1 Account Information (Google Sign-In)</h3>
+    <p>When you sign in with Google, we receive the following information:</p>
+    <ul>
+        <li>Full name</li>
+        <li>Email address</li>
+        <li>Google profile photo URL</li>
+        <li>Google account identifier (UID)</li>
+    </ul>
+    <p>You are also asked to choose a unique username (nickname) within the app.</p>
+
+    <h3>2.2 Location Data</h3>
+    <p>We use your device's location to show nearby deals. Location data is only collected while the app is in use and is used solely for the following purposes:</p>
+    <ul>
+        <li>Displaying nearby deals and discounts on the map</li>
+        <li>Attaching store location to deals you share</li>
+        <li>Location-based filtering</li>
+    </ul>
+
+    <h3>2.3 User-Generated Content</h3>
+    <ul>
+        <li>Deal photos (taken with camera)</li>
+        <li>Drawings and text annotations added to photos</li>
+        <li>Product category, price range, store information</li>
+        <li>Voting data (upvote/downvote)</li>
+    </ul>
+
+    <h3>2.4 Device and Usage Data</h3>
+    <ul>
+        <li>Device model and operating system version</li>
+        <li>App version</li>
+        <li>App usage frequency and duration (anonymous statistics)</li>
+        <li>Crash reports</li>
+    </ul>
+
+    <h3>2.5 Subscription and Payment Information</h3>
+    <p>Premium subscription transactions are managed entirely through Google Play. Credit card or bank information is never collected or stored by us. We only retain subscription status (active/inactive) and expiration date.</p>
+
+    <h3>Data Collection Summary</h3>
+    <table>
+        <tr><th>Data Type</th><th>Purpose</th><th>Retention Period</th></tr>
+        <tr><td>Name, email</td><td>Account management</td><td>Until account deletion</td></tr>
+        <tr><td>Username</td><td>Community identity</td><td>Until account deletion</td></tr>
+        <tr><td>Location</td><td>Nearby deals</td><td>Session duration only</td></tr>
+        <tr><td>Photos</td><td>Deal sharing</td><td>Until content deletion</td></tr>
+        <tr><td>Device info</td><td>Bug fixing</td><td>90 days</td></tr>
+        <tr><td>Subscription status</td><td>Premium access</td><td>During subscription</td></tr>
+    </table>
+</div>
+
+<div class="section">
+    <h2>3. How We Use Your Data</h2>
+    <p>We use collected data solely for the following purposes:</p>
+    <ul>
+        <li>Providing and improving app services</li>
+        <li>Creating and managing user accounts</li>
+        <li>Location-based deal discovery</li>
+        <li>Community content moderation and safety</li>
+        <li>Operating weekly ranking and badge systems</li>
+        <li>Managing premium subscriptions</li>
+        <li>Detecting and resolving technical issues</li>
+        <li>Fulfilling legal obligations</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>4. Data Sharing and Third Parties</h2>
+    <p>We do <strong>not sell</strong> your personal data to third parties. We only share data with the following service providers for operational purposes:</p>
+    <table>
+        <tr><th>Service Provider</th><th>Purpose</th><th>Privacy Policy</th></tr>
+        <tr><td>Google Firebase</td><td>Authentication, database, file storage, notifications</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+        <tr><td>Google Maps Platform</td><td>Map and location services</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+        <tr><td>Google Play</td><td>App distribution and subscription payments</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+    </table>
+    <p>In case of legal requirements (court orders, legal processes), your data may be shared with relevant authorities.</p>
+</div>
+
+<div class="section">
+    <h2>5. Data Security</h2>
+    <p>We take the following measures to protect your data:</p>
+    <ul>
+        <li>All data transfers are secured with SSL/TLS encryption</li>
+        <li>Database access is restricted through Firebase security rules</li>
+        <li>Users can only access their own data</li>
+        <li>Photos are stored on secure Firebase Storage</li>
+        <li>Payment information is processed through Google Play infrastructure, not stored on our servers</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>6. User Rights</h2>
+    <p>You have the following rights:</p>
+    <ul>
+        <li><strong>Right of access:</strong> Learn what data we collect about you</li>
+        <li><strong>Right to rectification:</strong> Correct inaccurate or incomplete data</li>
+        <li><strong>Right to erasure:</strong> Delete your account and all associated data</li>
+        <li><strong>Right to portability:</strong> Request a copy of your data</li>
+        <li><strong>Right to object:</strong> Object to data processing activities</li>
+    </ul>
+    <div class="highlight">
+        <strong>Account deletion:</strong> You can permanently delete your account and all your data by using the Profile &gt; Delete Account option within the app. Alternatively, you can contact us using the information below.
+    </div>
+</div>
+
+<div class="section">
+    <h2>7. Children's Privacy</h2>
+    <p>FırsatRadar is not directed at children under the age of 13. We do not knowingly collect personal data from individuals under 13. If you are a parent or guardian and discover that your child has used our app, please contact us and we will promptly delete the relevant data.</p>
+</div>
+
+<div class="section">
+    <h2>8. Cookies and Tracking Technologies</h2>
+    <p>The FırsatRadar mobile application does not directly use cookies. However, third-party services we use (Firebase, Google Maps) may employ their own tracking technologies. For detailed information about these technologies, please review the privacy policies of the respective service providers.</p>
+</div>
+
+<div class="section">
+    <h2>9. App Permissions</h2>
+    <table>
+        <tr><th>Permission</th><th>Why It's Needed</th></tr>
+        <tr><td>Camera</td><td>To take deal photos</td></tr>
+        <tr><td>Location (while in use)</td><td>To show nearby deals and select stores</td></tr>
+        <tr><td>Internet</td><td>To connect to app services</td></tr>
+        <tr><td>Storage</td><td>To temporarily store photos</td></tr>
+        <tr><td>Notifications</td><td>To send new deal notifications</td></tr>
+    </table>
+    <p>Each permission is used only for its stated purpose. You can revoke permissions at any time through your device settings.</p>
+</div>
+
+<div class="section">
+    <h2>10. Policy Changes</h2>
+    <p>We may update this privacy policy from time to time. When significant changes are made, we will notify you through an in-app notification. The updated policy will be published on this page and the "Last updated" date will be revised.</p>
+</div>
+
+<div class="section">
+    <h2>11. Contact</h2>
+    <p>For questions or requests regarding our privacy policy, you can reach us at:</p>
+    <ul>
+        <li><strong>Email:</strong> eefury@gmail.com</li>
+        <li><strong>Subject:</strong> Privacy Policy Request</li>
+    </ul>
+    <p>We will respond to your requests within 30 days.</p>
+</div>
+
+<div class="section">
+    <h2>12. Legal Basis</h2>
+    <p>This privacy policy has been prepared in compliance with the Turkish Personal Data Protection Law (KVKK, Law No. 6698),
